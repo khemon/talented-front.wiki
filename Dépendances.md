@@ -17,3 +17,4 @@ npm install --save @angular/material @angular/cdk
 npm install --save angular/material2-builds angular/cdk-builds
 npm install --save @angular/animations
 npm install bootstrap@4.0.0-beta.2
+npm install --save @ng-bootstrap/ng-bootstrap
