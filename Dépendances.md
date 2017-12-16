@@ -21,5 +21,5 @@ agm
 npm install angular2-jwt
 
 -- angular calendar
-npm install --save angular-calendar
-* 
+* npm install --save angular-calendar
+
